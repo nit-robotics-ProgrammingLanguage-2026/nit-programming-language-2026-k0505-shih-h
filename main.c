@@ -3,16 +3,16 @@
 int main(void)
 {
     int input;
-    if (scanf("%d", &input) == 1)
-    {
-      if (input < 0 || input > 10)
+    scanf("%d", &input);
+    
+      if (input < 0 || input >= 10)
       {
         printf ("OK");
       }
-      if (input >= 0 && input <= 10)
+      if (input >= 0 && input < 10)
       {
         printf ("NG");
       }
-    } 
+    
      return 0;
 }
